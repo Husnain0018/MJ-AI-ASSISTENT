@@ -1,0 +1,7 @@
+{
+  "name": "MJ - AI Voice Assistant",
+  "description": "A sassy, witty, and intelligent Indian male AI voice assistant named MJ.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
